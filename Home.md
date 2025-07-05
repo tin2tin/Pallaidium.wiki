@@ -1,10 +1,18 @@
-Welcome to the Pallaidium wiki!
-
 # Pallaidium
 
 Pallaidium is a free, generative AI movie studio integrated directly into the Blender Video Sequence Editor (VSE). It empowers users to generate video, images, audio, and text from simple text prompts or existing media strips, streamlining the creative process within a single application.
 
 This document provides comprehensive information for installing, using, understanding the features, and troubleshooting Pallaidium.
+
+### Index
+
+*   [Features](#features)
+*   [Installation](#installation)
+*   [Troubleshooting](#troubleshooting)
+*   [Usage](#usage)
+*   [Advanced Controls](#advanced-controls)
+*   [Supported Models](#supported-models)
+*   [Useful Add-ons](#useful-add-ons)
 
 # Features
 
@@ -12,18 +20,9 @@ Pallaidium provides a comprehensive suite of generative AI tools directly inside
 
 ### Core Generation Capabilities
 
-*   Text to Video
-*   Text to Image
-*   Text to Text (Prompt rewriting/Captioning)
-*   Text to Speech
-*   Text to Audio (Sound effects)
-*   Text to Music
-*   Image to Image (Stylization/Refinement)
-*   Image to Video (Animation)
-*   Image to Text (Captioning)
-*   Video to Video (Stylization)
-*   Video to Image
-*   Video to Text
+*   **Text-to-Media:** Generate Video, Image, Speech, Music, and Sound Effects from a text prompt.
+*   **Media-to-Media:** Perform Video-to-Video, Image-to-Image, and Image-to-Video transformations.
+*   **Utility Functions:** Generate Text-from-Text (Prompt Rewriting), Image-from-Text (Captioning), and Video-from-Text.
 
 ### Generation Matrix
 This matrix provides a quick overview of the core generative capabilities, mapping input types to possible outputs.
@@ -34,21 +33,12 @@ This matrix provides a quick overview of the core generative capabilities, mappi
 | **Image**| ✅ | ✅ | ✅ | | | |
 | **Video**| ✅ | ✅ | ✅ | | | |
 
-### Advanced Controls and Refinements
-
-*   **ControlNet:** Support for Canny, OpenPose, and Scribble inputs.
-*   **ADetailer:** Automated detail enhancement.
-*   **IP Adapter:** Face transfer and Style transfer.
-*   **LoRAs:** Support for multiple LoRAs with adjustable weights.
-*   **Style selector:** Apply predefined styles to generations.
-*   **Adjustable Parameters:** Seed, Quality steps, Strip power (denoising strength), Frames (Duration), and Word power (guidance scale).
-
 ### Workflow Enhancements
 
-*   **Batch Processing:** Batch conversion, refinement, and upscaling for images and movies.
-*   **Prompt Batching:** Use text strips for sequential prompt generation.
-*   **Management:** Model card selector, user-defined file paths, and automatic metadata (seed/prompt) in strip names.
-*   **UI/UX:** Render-to-path selector and render finished notifications.
+*   **Batch Processing:** Batch convert, refine, and upscale multiple strips at once.
+*   **Prompt Batching:** Use VSE text strips for sequential prompt generation.
+*   **File Management:** Set custom paths for models and generated files. A convenient **Open Output Folder** button is available in the UI.
+*   **UI/UX:** A clean interface with a "Show Advanced Options" checkbox to reveal deeper settings. Get desktop notifications when rendering is complete.
 
 # Installation
 
@@ -58,7 +48,7 @@ Follow these steps carefully to install Pallaidium and its dependencies.
 
 | Component | Requirement |
 | :--- | :--- |
-| **Operating System** | Windows. Limited support for Linux and [MacOS](https://github.com/tin2tin/Pallaidium/wiki/macOS-Compatibility-Status) |
+| **Operating System** | Windows. Limited support for Linux and [macOS](https://github.com/tin2tin/Pallaidium/wiki/macOS-Compatibility-Status) |
 | **Graphics Card** | CUDA-supported Nvidia card with at least 6 GB of VRAM |
 | **CUDA Version** | 12.4 |
 | **Storage** | 20+ GB of free HDD space (each AI model requires 6+ GB) |
@@ -67,7 +57,7 @@ Follow these steps carefully to install Pallaidium and its dependencies.
 
 1.  **Install Git:** Download and install Git from [https://git-scm.com/downloads](https://git-scm.com/downloads), ensuring it is added to your system's PATH.
 2.  **Download the Add-on:** Download the latest add-on zip file from [https://github.com/tin2tin/Pallaidium/archive/refs/heads/main.zip](https://github.com/tin2tin/Pallaidium/archive/refs/heads/main.zip).
-3.  **Run Blender as Administrator:** You **must** right-click the Blender icon and select "Run as Administrator" to install dependencies correctly and avoid permission errors.
+3.  **Run Blender as Administrator:** You **must** right-click the Blender icon and select "Run as Administrator" on Windows to install dependencies correctly.
 4.  **Install the Add-on in Blender:**
     *   Open Blender (as Administrator).
     *   Go to `Preferences > Add-ons > Install`.
@@ -80,6 +70,20 @@ Follow these steps carefully to install Pallaidium and its dependencies.
 
 **Important Note:** The first time you execute any model, 5-10 GB of data will be downloaded from HuggingFace. This only happens once per model.
 
+# Troubleshooting
+
+If you encounter issues, consult this guide for common solutions.
+
+| Problem | Description/Error Message | Solution |
+| :--- | :--- | :--- |
+| **Dependency/Module Errors** | Missing Python modules or installation failures. | Use the `blender_pip` add-on to manually install packages: [https://github.com/tin2tin/blender_pip](https://github.com/tin2tin/blender_pip) |
+| **MSVC Error** | "WARNING: Failed to find MSVC" during installation. | Install "Tools for Visual Studio" from Microsoft: [https://aka.ms/vs/17/release/vs_BuildTools.exe](https://aka.ms/vs/17/release/vs_BuildTools.exe) |
+| **Out of Memory** | "CUDA is out of memory" error during generation. | 1. Restart Blender to clear VRAM.<br>2. If you have low VRAM, try disabling "System Memory Fallback" in your NVIDIA control panel. |
+| **Broken/Distorted Renders** | Generated media appears corrupted or has incorrect dimensions. | Ensure the resolution set in the panel matches the native resolution of the model (check the Model Card in Preferences). |
+| **Stuttering Playback** | Generated video strips play back slowly in the VSE. | Select the strip, then go to `Menu > Strip > Movie Strip > Set Render Size`. |
+| **Installation Permissions** | Errors related to file writing or "access denied." | Always run Blender as Administrator when installing or managing dependencies. |
+
+
 # Usage
 
 ### Accessing the Panel
@@ -88,38 +92,61 @@ The Pallaidium panel is located in Blender's **Video Sequence Editor > Sidebar (
 
 ### Basic Workflow
 
-1.  **Select Output Type:** In the "Output" section, choose your desired media type: **Image**, **Video**, **Audio**, or **Text**.
+1.  **Select Output Type:** Choose your desired media type: **Image**, **Video**, **Audio**, or **Text**.
 2.  **Select Model:** Choose a specific AI model from the dropdown list.
 3.  **Configure Input Source:**
     *   **From Text Prompts:** Leave the `Input` dropdown on `Prompts` and enter your text.
     *   **From Existing Strips:** Select one or more strips in the VSE timeline and set the `Input` dropdown to `Strips`.
-4.  **Adjust Parameters:** Configure settings like resolution, quality steps, guidance scale, duration, and seeds.
+4.  **Adjust Parameters:** Configure basic settings like prompts, resolution, and seed.
 5.  **Generate:** Click `Generate` (for prompts) or `Generate from Strips`.
 
 The generated media is automatically saved to the directory specified in the add-on preferences and added to your VSE timeline.
 
-### Batch Processing
-
-Pallaidium excels at batch operations. Select multiple strips (text, image, or video) in the timeline, configure your settings, and click `Generate from Strips` to process them sequentially. The file name and seed (if present in the source strip's name) are automatically used, a feature that can be toggled in the preferences.
-
 ### Audio Generation
 
-Pallaidium can generate speech, music, and sound effects using various models.
+Pallaidium can generate speech, music, and sound effects using various models. For high-quality text-to-speech, the Parler TTS model is available with the following voices:
 
-#### Parler TTS Voices
+*   Aaron, Alisa, Anna, Barbara, Bill, Brenda, Bruce, Carol, David, Eileen, Emily, Eric, Gary, James, Jason, Jenna, Jerry, Jon, Jordan, Joy, Karen, Laura, Lauren, Lea, Mike, Naomie, Patrick, Rebecca, Rick, Rose, Tom, Tina, Will, Yann.
 
-For high-quality text-to-speech, the Parler TTS model is available with the following voices:
+# Advanced Controls
 
-Aaron, Alisa, Anna, Barbara, Bill, Brenda, Bruce, Carol, David, Eileen, Emily, Eric, Gary, James, Jason, Jenna, Jerry, Jon, Jordan, Joy, Karen, Laura, Lauren, Lea, Mike, Naomie, Patrick, Rebecca, Rick, Rose, Tom, Tina, Will, Yann.
+### Style Presets
+
+Quickly apply a predefined style to your prompt. These presets are customizable by editing the `prompts.json` file in the addon's folder.
+*   **Default Presets:** `Cinematic`, `Photographic`, `Anime`, `Manga`, `Fantasy`, `Neon Punk`, `3D Model`, etc.
+
+### ControlNet
+
+Use a source image to control the composition, pose, or structure of the generated output.
+*   **Models:** `Canny` (edge detection), `OpenPose` (human pose), `Scribble` (line drawings).
+*   **Parameters:** Adjust `Conditioning Scale` (strength), `Guidance Start`, and `Guidance End` for precise control.
+
+### LoRAs (Low-Rank Adaptation)
+
+Apply one or more LoRA models to guide the generation towards a specific character, object, or artistic style. The influence of the LoRA can be adjusted with the `LoRA Weight` parameter.
+
+### IP Adapter (Image Prompt)
+
+Use an input image as a prompt to transfer its style or facial characteristics to the generated output. The strength is controlled by the `IP Adapter Scale`.
+
+### ADetailer (Automatic Detailer)
+
+Enable this feature to automatically detect objects (typically faces) in the generated image and run a second, targeted pass to improve their detail and coherence.
+
+### Key Parameters Explained
+
+*   **Quality Steps (Inference Steps):** The number of steps the model takes to generate the media. Higher values can improve quality but increase render time.
+*   **Word Power (CFG Scale):** How strongly the model adheres to your text prompt. Higher values mean stricter adherence.
+*   **Strip Power (Denoising Strength):** In media-to-media generation, this controls how much the original source is altered. A low value preserves the original, while a high value gives the AI more creative freedom.
 
 # Supported Models
 
-Pallaidium integrates a variety of state-of-the-art generative models from HuggingFace.
+Pallaidium integrates a variety of state-of-the-art generative models from ex. HuggingFace.
 
 ### Video Models
 | Model Name | HuggingFace Link |
 |:---|:---|
-| FramePack | - |
+| FramePack |[https://github.com/lllyasviel/FramePack] |
 | SkyReels-V1-Hunyuan-I2V/T2V | [Tencent-Hunyuan/SkyReels-V1](https://huggingface.co/Tencent-Hunyuan/SkyReels-V1) |
 | HunyuanVideo | [Tencent-Hunyuan/Hunyuan-Video](https://huggingface.co/Tencent-Hunyuan/Hunyuan-Video) |
 | LTX-Video | [lightricks/ltx-video](https://huggingface.co/lightricks/ltx-video) |
@@ -143,17 +170,10 @@ Pallaidium integrates a variety of state-of-the-art generative models from Huggi
 | RealVisXL V4.0 | [SG161222/RealVisXL_V4.0](https://huggingface.co/SG161222/RealVisXL_V4.0) |
 | ProteusV0.4 | [dataautogpt3/ProteusV0.4](https://huggingface.co/dataautogpt3/ProteusV0.4) |
 | BLIP Diffusion | [Salesforce/blipdiffusion](https://huggingface.co/Salesforce/blipdiffusion) |
-| OmniGen | - |
-| Chroma | - |
+| OmniGen | [https://github.com/VectorSpaceLab/OmniGen] |
+| Chroma | [https://huggingface.co/lodestones/Chroma] |
 | Lumina 2 | [Alpha-VLLM/Lumina-txl-2.0](https://huggingface.co/Alpha-VLLM/Lumina-txl-2.0) |
 | Sana | [Efficient-Large-Model/Sana-1024](https://huggingface.co/Efficient-Large-Model/Sana-1024) |
-
-### ControlNet Models
-| Model Name | HuggingFace Link |
-|:---|:---|
-| Canny SDXL | [diffusers/controlnet-canny-sdxl-1.0-small](https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0-small) |
-| OpenPose SDXL | [xinsir/controlnet-openpose-sdxl-1.0](https://huggingface.co/xinsir/controlnet-openpose-sdxl-1.0) |
-| Scribble SDXL | [xinsir/controlnet-scribble-sdxl-1.0](https://huggingface.co/xinsir/controlnet-scribble-sdxl-1.0) |
 
 ### Audio Models
 | Model Name | HuggingFace Link |
@@ -165,25 +185,15 @@ Pallaidium integrates a variety of state-of-the-art generative models from Huggi
 | MMAudio | [hustvl/MM-Audio](https://huggingface.co/hustvl/MM-Audio)|
 | Chatterbox | [codem-solutions/chatterbox](https://huggingface.co/codem-solutions/chatterbox) |
 
-### Utility Models
+### Utility & ControlNet Models
 | Task | Model Name | HuggingFace Link |
 |:---|:---|:---|
 | **Background Removal** | BiRefNet_HR | [ZhengPeng7/BiRefNet_HR](https://huggingface.co/ZhengPeng7/BiRefNet_HR) |
 | **Caption/Prompt Gen** | Florence-2-large | [microsoft/Florence-2-large](https://huggingface.co/microsoft/Florence-2-large) |
 | **Prompt Rewriter** | MoviiGen1.1 | [ZuluVision/moviigen-1.1-prompt_rewriter](https://huggingface.co/ZuluVision/moviigen-1.1-prompt_rewriter) |
-
-# Troubleshooting
-
-If you encounter issues, consult this guide for common solutions.
-
-| Problem | Description/Error Message | Solution |
-| :--- | :--- | :--- |
-| **Dependency/Module Errors** | Missing Python modules or installation failures. | Use the `blender_pip` add-on to manually install packages: [https://github.com/tin2tin/blender_pip](https://github.com/tin2tin/blender_pip) |
-| **MSVC Error** | "WARNING: Failed to find MSVC" during installation. | Install "Tools for Visual Studio" from Microsoft: [https://aka.ms/vs/17/release/vs_BuildTools.exe](https://aka.ms/vs/17/release/vs_BuildTools.exe) |
-| **Out of Memory** | "CUDA is out of memory" error during generation. | 1. Restart Blender to clear VRAM.<br>2. If you have low VRAM, try disabling "System Memory Fallback" in your NVIDIA control panel. |
-| **Broken/Distorted Renders** | Generated media appears corrupted or has incorrect dimensions. | Ensure the resolution set in the panel matches the native resolution of the model (check the Model Card in Preferences). |
-| **Stuttering Playback** | Generated video strips play back slowly in the VSE. | Select the strip, then go to `Menu > Strip > Movie Strip > Set Render Size`. |
-| **Installation Permissions** | Errors related to file writing or "access denied." | Always run Blender as Administrator when installing or managing dependencies. |
+| **ControlNet Canny** | Canny SDXL | [diffusers/controlnet-canny-sdxl-1.0-small](https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0-small) |
+| **ControlNet OpenPose** | OpenPose SDXL | [xinsir/controlnet-openpose-sdxl-1.0](https://huggingface.co/xinsir/controlnet-openpose-sdxl-1.0) |
+| **ControlNet Scribble** | Scribble SDXL | [xinsir/controlnet-scribble-sdxl-1.0](https://huggingface.co/xinsir/controlnet-scribble-sdxl-1.0) |
 
 # Useful Add-ons
 
