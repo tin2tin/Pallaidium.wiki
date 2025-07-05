@@ -2,7 +2,7 @@
 
 As the main developer of Palladium does not have access to MacOS, all development, testing and support is contributor based.  
 
-This table tracks the current working status of different models on macOS.
+---
 
 **Environment:**
 *   **Blender:** 4.5
