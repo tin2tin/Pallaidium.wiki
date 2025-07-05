@@ -1,6 +1,6 @@
 # macOS Compatibility Status
 
-As the main developer of Palladium does not have access to MacOS, all development, testing and support contributor based.  
+As the main developer of Palladium does not have access to MacOS, all development, testing and support is contributor based.  
 
 This table tracks the current working status of different models on macOS.
 
@@ -8,11 +8,6 @@ This table tracks the current working status of different models on macOS.
 *   **Blender:** 4.5
 *   **macOS:** (Specify your version, e.g., Sonoma 14.5)
 *   **Hardware:** (Specify your Mac model, e.g., M2 Pro)
-
-### Status Legend
-*   ✅ **Working**: The model generates an image as expected.
-*   ⚠️ **Works with Issues**: The model works, but has performance or stability problems.
-*   ⛔ **Not Working / Crashes**: The model fails to generate, throws an error, or crashes Blender.
 
 ---
 
@@ -38,3 +33,10 @@ This table tracks the current working status of different models on macOS.
 | **Flux Schnell** | ⛔ | **Major Memory Leak**. The process runs away with memory and hangs the application. |
 | **Chroma** | ⛔ | **Requires NVIDIA GPU**. The model uses `bitsandbytes` for quantization, which requires a CUDA-enabled GPU. This will not work on macOS with Apple Silicon or AMD GPUs. |
 | **Sana** | ⛔ | **Requires NVIDIA GPU**. The model uses `bitsandbytes` for quantization, which requires a CUDA-enabled GPU. This will not work on macOS with Apple Silicon or AMD GPUs. |
+
+---
+
+### Status Legend
+*   ✅ **Working**: The model generates an image as expected.
+*   ⚠️ **Works with Issues**: The model works, but has performance or stability problems.
+*   ⛔ **Not Working / Crashes**: The model fails to generate, throws an error, or crashes Blender.
