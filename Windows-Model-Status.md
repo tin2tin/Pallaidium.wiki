@@ -27,5 +27,5 @@
 | Model | Status | Notes |
 |---|---|---|
 | Image Captioning: Blip | ✅ | Works as expected. |
-| Image Captioning: Florence-2 | ❌ | [Error](https://github.com/tin2tin/Pallaidium/issues/136)  |
+| Image Captioning: Florence-2 | ❌ | [Error Report](https://github.com/tin2tin/Pallaidium/issues/136)  |
 | Prompt Enhancer: MoviiGen | ✅ | Works as expected. |
