@@ -171,8 +171,8 @@ Pallaidium integrates a variety of state-of-the-art generative models from ex. H
 | RealVisXL V4.0 | [SG161222/RealVisXL_V4.0](https://huggingface.co/SG161222/RealVisXL_V4.0) |
 | ProteusV0.4 | [dataautogpt3/ProteusV0.4](https://huggingface.co/dataautogpt3/ProteusV0.4) |
 | BLIP Diffusion | [Salesforce/blipdiffusion](https://huggingface.co/Salesforce/blipdiffusion) |
-| OmniGen | [https://github.com/VectorSpaceLab/OmniGen] |
-| Chroma | [https://huggingface.co/lodestones/Chroma] |
+| OmniGen | [VectorSpaceLab/OmniGen](https://github.com/VectorSpaceLab/OmniGen) |
+| Chroma | [lodestones/Chroma](https://huggingface.co/lodestones/Chroma) |
 | Lumina 2 | [Alpha-VLLM/Lumina-txl-2.0](https://huggingface.co/Alpha-VLLM/Lumina-txl-2.0) |
 | Sana | [Efficient-Large-Model/Sana-1024](https://huggingface.co/Efficient-Large-Model/Sana-1024) |
 
