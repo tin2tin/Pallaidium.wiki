@@ -21,3 +21,11 @@
 | Audio: Video to Audio | ✅ | Works as expected. |
 | Audio: Stable Audio Open | ✅ | Works as expected. |
 | Speech: Parler TTS Large | ❌ | [Error Report](https://github.com/huggingface/parler-tts/issues/219) |
+
+### Text Models
+
+| Model | Status | Notes |
+|---|---|---|
+| Image Captioning: Blip | ✅ | Works as expected. |
+| Image Captioning: Florence-2 | ❌ | [Error](https://github.com/tin2tin/Pallaidium/issues/136)  |
+| Prompt Enhancer: MoviiGen | ✅ | Works as expected. |
