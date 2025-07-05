@@ -12,6 +12,21 @@
 | Lumina Image 2.0 | ✅ | Works as expected. |
 | Sana 1600M 1024px | ✅ | Works as expected. |
 
+
+### Image to Image
+
+| Model | Status | Notes |
+|---|---|---|
+| Flux 1 Dev | ✅ | Works as expected. |
+| Flux Schnell | ✅ | Works as expected. |
+| Flux.1 Kontext Dev | ✅ | Works as expected. |
+| FLUX Canny | ✅ | Works as expected. |
+| FLUX Depth | ✅ | Works as expected. |
+| FLUX Redux | ✅ | Works as expected. |
+| Chroma | ✅ | Works as expected. |
+| Lumina Image 2.0 | ✅ | Works as expected. |
+| Sana 1600M 1024px | ✅ | Works as expected. |
+
 ### Audio Models
 
 | Model | Status | Notes |
