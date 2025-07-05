@@ -7,7 +7,7 @@
 | Flux.1 Kontext Dev | ✅ | Works as expected. |
 | Chroma | ✅ | Works as expected. |
 | Stable Diffusion XL 1.0 (1024x1024) | ✅ | Works as expected. |
-| Stable Diffusion 3.5 Large | ❌ | Error: Config missing |
+| Stable Diffusion 3.5 Large | ✅ | Works as expected. |
 | Stable Diffusion 3.5 Medium | ✅ | Works as expected. |
 | Lumina Image 2.0 | ✅ | Works as expected. |
 | Sana 1600M 1024px | ✅ | Works as expected. |
