@@ -1,5 +1,7 @@
 # macOS Compatibility Status
 
+As the main developer of Palladium does not have access to MacOS, all development, testing and support contributor based.  
+
 This table tracks the current working status of different models on macOS.
 
 **Environment:**
@@ -26,7 +28,7 @@ This table tracks the current working status of different models on macOS.
 | **OpenDalle** | ✅ | Works as expected. |
 | **Proteus 0.4** | ✅ | Works as expected. |
 | **RealVisXL** | ✅ | Works as expected. |
-
+| **Lumina** | ✅ | Works as expected. |
 ---
 
 ### Models with Known Issues
@@ -34,7 +36,6 @@ This table tracks the current working status of different models on macOS.
 | Model | Status | Reason for Failure / Notes |
 | :--- | :---: | :--- |
 | **Flux Schnell** | ⛔ | **Major Memory Leak**. The process runs away with memory and hangs the application. |
-| **Lumina 2.0** | ⛔ | **Outdated Library Call**. The `diffusers` library was updated, but the addon is still using an old, deprecated function name (`Lumina2Text2ImgPipeline` instead of `Lumina2Pipeline`). This requires a code fix in the addon. |
 | **Chroma** | ⛔ | **Requires NVIDIA GPU**. The model uses `bitsandbytes` for quantization, which requires a CUDA-enabled GPU. This will not work on macOS with Apple Silicon or AMD GPUs. |
 | **Sana** | ⛔ | **Requires NVIDIA GPU**. Fails with a `bitsandbytes` error, which requires a CUDA-enabled GPU. |
 | **Omnigen** | ⛔ | **Hard Crash**. Selecting this model causes Blender to crash immediately. The root cause is under investigation. |
