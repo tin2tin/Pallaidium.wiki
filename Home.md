@@ -48,7 +48,7 @@ Follow these steps carefully to install Pallaidium and its dependencies.
 
 | Component | Requirement |
 | :--- | :--- |
-| **Operating System** | Windows. Limited support for Linux and [macOS](https://github.com/tin2tin/Pallaidium/wiki/macOS-Compatibility-Status) |
+| **Operating System** | [Windows](https://github.com/tin2tin/Pallaidium/wiki/Windows-Model-Status). Limited support for Linux and [macOS](https://github.com/tin2tin/Pallaidium/wiki/macOS-Compatibility-Status) |
 | **Graphics Card** | CUDA-supported Nvidia card with at least 6 GB of VRAM |
 | **CUDA Version** | 12.4 |
 | **Storage** | 20+ GB of free HDD space (each AI model requires 6+ GB) |
