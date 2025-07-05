@@ -37,5 +37,4 @@ This table tracks the current working status of different models on macOS.
 | :--- | :---: | :--- |
 | **Flux Schnell** | ⛔ | **Major Memory Leak**. The process runs away with memory and hangs the application. |
 | **Chroma** | ⛔ | **Requires NVIDIA GPU**. The model uses `bitsandbytes` for quantization, which requires a CUDA-enabled GPU. This will not work on macOS with Apple Silicon or AMD GPUs. |
-| **Sana** | ⛔ | **Requires NVIDIA GPU**. Fails with a `bitsandbytes` error, which requires a CUDA-enabled GPU. |
-| **Omnigen** | ⛔ | Unknown. |
+| **Sana** | ⛔ | **Requires NVIDIA GPU**. The model uses `bitsandbytes` for quantization, which requires a CUDA-enabled GPU. This will not work on macOS with Apple Silicon or AMD GPUs. |
