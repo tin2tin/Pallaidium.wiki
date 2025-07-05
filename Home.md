@@ -161,6 +161,7 @@ Pallaidium integrates a variety of state-of-the-art generative models from ex. H
 | SDXL Lightning | [ByteDance/SDXL-Lightning](https://huggingface.co/ByteDance/SDXL-Lightning) |
 | Stable Diffusion 3 Medium | [stabilityai/stable-diffusion-3-medium-diffusers](https://huggingface.co/stabilityai/stable-diffusion-3-medium-diffusers) |
 | FLUX.1 Schnell/Dev | [black-forest-labs/FLUX.1-schnell](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
+| Relighting Kontext | [kontext-community/relighting-kontext-dev-lora-v3](https://huggingface.co/kontext-community/relighting-kontext-dev-lora-v3) |
 | Fluently-XL-Final | [fluently/Fluently-XL-Final](https://huggingface.co/fluently/Fluently-XL-Final) |
 | Shuttle Jaguar | [shuttleai/shuttle-jaguar](https://huggingface.co/shuttleai/shuttle-jaguar) |
 | HunyuanDiT | [Tencent-Hunyuan/HunyuanDiT-v1.2-Diffusers](https://huggingface.co/Tencent-Hunyuan/HunyuanDiT-v1.2-Diffusers) |
