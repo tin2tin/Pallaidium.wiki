@@ -27,6 +27,7 @@
 | SDXL 3.5 Medium | ✅ | Works as expected. |
 | Lumina Image 2.0 | ✅ | Works as expected. |
 | OmniGen | ✅ | Works as expected. |
+| BiRefNet Remove Background | ✅ | Works as expected. |
 
 
 ### Audio Models
