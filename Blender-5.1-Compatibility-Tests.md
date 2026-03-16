@@ -1,3 +1,5 @@
+Results for testing the fork: https://github.com/tin2tin/Pallaidium/tree/Blender-5.1 with the most basic prompt or image input. 
+
 ### Image Models
 
 | Model | Status | Notes |
