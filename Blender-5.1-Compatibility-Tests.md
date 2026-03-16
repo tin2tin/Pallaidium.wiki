@@ -1,4 +1,4 @@
-### IMage Models
+### Image Models
 
 | Model | Status | Notes |
 |---|---|---|
@@ -7,6 +7,11 @@
 | Flux2 | ❌ | Error: Error: Python: RuntimeError: class SEQUENCER_OT_generate_image, function execute: incompatible return value , TypeError(, Function.result expected a set, not a str) Location: C:\Users\peter\Documents\Pall_51_1.blend\Text:178 |
 | FLUX.2 klein 4B | ✅ | Works as expected. |
 | FLUX.2 klein 9B | ✅ | Works as expected. |
+| Flux Dev | ✅ | Works as expected. |
+| Z-Image | ✅ | Works as expected. |
+| Z-Image Turbo | ✅ | Works as expected. |
+| Flux Schnell | ✅ | Works as expected. |
+| Flux Kontext | ✅ | Works as expected. |
 
 
 ### Audio Models
