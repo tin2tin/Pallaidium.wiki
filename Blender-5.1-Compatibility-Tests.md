@@ -1,4 +1,6 @@
 
+
+
 ### Audio Models
 
 | Model | Status | Notes |
@@ -10,7 +12,7 @@
 | Audio: Stable Audio Open | ✅ | Works as expected. |
 
 
-### TEXT MODELS
+### Text Models
 
 | Model | Status | Notes |
 |---|---|---|
