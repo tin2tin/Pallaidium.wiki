@@ -13,6 +13,20 @@
 | Flux Schnell | ✅ | Works as expected. |
 | Flux Kontext | ✅ | Works as expected. |
 | Flux Kontext Relight | ✅ | Works as expected. |
+| Flux Canny | ❌ | Error: Error: Python: Traceback (most recent call last):   File "C:\Users\peter\AppData\Roaming\Blender Foundation\Blender\5.1\extensions\user_default\pallaidium_generative_ai\__init__.py", line 11990, in execute     elif target_type == "image": sequencer.generate_image()                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^ RuntimeError: Error: Python: Traceback (most recent call last):   File "C:\Users\peter\AppData\Roaming\Blender Foundation\Blender\5.1\extensions\user_default\pallaidium_generative_ai\__init__.py", line 8647, in execute     from controlnet_aux import CannyDetector ModuleNotFoundError: No module named 'controlnet_aux' Location: C:\Users\peter\AppData\Roaming\Blender Foundation\Blender\5.1\extensions\user_default\pallaidium_generative_ai\__init__.py:11990 Location: C:\Users\peter\Documents\Pall_51_1.blend\Text:198 |
+| Flux Depth | ✅ | Works as expected. |
+| Flux Redux | ❌ | Error: Error: Python: Traceback (most recent call last):   File "C:\Users\peter\AppData\Roaming\Blender Foundation\Blender\5.1\extensions\user_default\pallaidium_generative_ai\__init__.py", line 11990, in execute     elif target_type == "image": sequencer.generate_image()                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^ RuntimeError: Error: Python: Traceback (most recent call last):   File "C:\Users\peter\AppData\Roaming\Blender Foundation\Blender\5.1\extensions\user_default\pallaidium_generative_ai\__init__.py", line 10090, in execute     pipe_prior_output = pipe_prior_redux(image)                         ^^^^^^^^^^^^^^^^ UnboundLocalError: cannot access local variable 'pipe_prior_redux' where it is not associated with a value Location: C:\Users\peter\AppData\Roaming\Blender Foundation\Blender\5.1\extensions\user_default\pallaidium_generative_ai\__init__.py:11990 Location: C:\Users\peter\Documents\Pall_51_1.blend\Text:198 |
+| Chroma | ✅ | Works as expected. |
+| SDXL 1.0 (1024x1024) | ✅ | Works as expected. |
+| SDXL 3.5 Large | ✅ | Works as expected. |
+| SDXL 3.5 Medium | ✅ | Works as expected. |
+| Lumina Image 2.0 | ✅ | Works as expected. |
+| Chroma | ✅ | Works as expected. |
+| SDXL 1.0 (1024x1024) | ✅ | Works as expected. |
+| SDXL 3.5 Large | ❌ | Error:  |
+| SDXL 3.5 Medium | ✅ | Works as expected. |
+| Lumina Image 2.0 | ✅ | Works as expected. |
+| OmniGen | ✅ | Works as expected. |
 
 
 ### Audio Models
