@@ -1,4 +1,12 @@
+### IMage Models
 
+| Model | Status | Notes |
+|---|---|---|
+| Qwen-Image-2512-Turbo | ✅ | Works as expected. |
+| Qwen Multi-image Edit 2511 | ✅ | Works as expected. |
+| Flux2 | ❌ | Error: Error: Python: RuntimeError: class SEQUENCER_OT_generate_image, function execute: incompatible return value , TypeError(, Function.result expected a set, not a str) Location: C:\Users\peter\Documents\Pall_51_1.blend\Text:178 |
+| FLUX.2 klein 4B | ✅ | Works as expected. |
+| FLUX.2 klein 9B | ✅ | Works as expected. |
 
 
 ### Audio Models
