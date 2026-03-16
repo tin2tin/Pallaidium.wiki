@@ -12,6 +12,7 @@
 | Z-Image Turbo | ✅ | Works as expected. |
 | Flux Schnell | ✅ | Works as expected. |
 | Flux Kontext | ✅ | Works as expected. |
+| Flux Kontext Relight | ✅ | Works as expected. |
 
 
 ### Audio Models
