@@ -29,6 +29,14 @@
 | OmniGen | ✅ | Works as expected. |
 | BiRefNet Remove Background | ✅ | Works as expected. |
 
+### Video Models
+| Model | Status | Notes |
+|---|---|---|
+| FramePack 960x544x(frames/4+1) | ✅ | Works as expected. |
+| LTX-2 Multi-Input (Text, Audio & Image in Meta Strips) | ✅ | Works as expected. |
+
+
+
 
 ### Audio Models
 
