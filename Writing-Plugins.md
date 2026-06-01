@@ -1,5 +1,3 @@
-# Writing Plugins
-
 Pallaidium discovers AI models at startup from a folder of plain Python files.
 Adding a new model means dropping one `.py` file in the right folder — no
 registration code, no `__init__.py` edits, no restart of the registry.
