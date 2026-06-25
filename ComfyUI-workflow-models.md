@@ -119,7 +119,9 @@ disambiguate them. Add a **`bindings`** map to the sidecar that names the exact
   `"269"`, …) is a node id; its `class_type` and `_meta.title` tell you which is
   which.
 
-A complete worked example ships in this folder: [`ltx-2.3-i2v.json`](ltx-2.3-i2v.json)
+A complete worked example ships in this folder: 
+
++ [`ltx-2.3-i2v.json`](ltx-2.3-i2v.json)
 + [`ltx-2.3-i2v.meta.json`](ltx-2.3-i2v.meta.json).
 
 ## 5. Use it
