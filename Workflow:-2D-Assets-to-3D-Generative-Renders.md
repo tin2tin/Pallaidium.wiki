@@ -4,6 +4,8 @@ This guide outlines a hybrid pipeline combining standard 3D scene composition in
 
 [YouTube](https://www.youtube.com/watch?v=8m2GPwNiVNs)
 
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/8m2GPwNiVNs/0.jpg)](http://www.youtube.com/watch?v=8m2GPwNiVNs "Video Title")
+
 ## Table of Contents
 1. [Prerequisites & Add-ons](#prerequisites--add-ons)
 2. [Phase 1: 2D to 3D Asset Creation](#phase-1-2d-to-3d-asset-creation)
@@ -61,7 +63,7 @@ https://github.com/user-attachments/assets/44a4e4b9-a375-46c2-9e17-a7c3473c605c
    * With the HDRI environment active, use the **HDRI Sun Aligner** add-on. This tool requires the HDRI data to detect the light angle (the brightest point in the sky) and will automatically align Blender's Sun light to match. This instantly creates realistic, cohesive shadows for your 3D assets.
    * *Optional:* Once the sun is aligned, you can switch the background to a Half Dome if you prefer having standard physical geometry for the background in your viewport.
 
-<img width="990" height="397" alt="nymkd3D" src="https://github.com/user-attachments/assets/967c42d4-9582-4ede-9e15-e3005253e799" />
+<img alt="nymkd3D" src="https://github.com/user-attachments/assets/967c42d4-9582-4ede-9e15-e3005253e799" />
 
 ---
 
@@ -84,7 +86,7 @@ Now we compose the actual shot and extract the depth data the AI needs to unders
 
 This is where everything comes together. We will feed our original 2D assets, our new depth map, and our background into Pallaidium using FLUX.2.
 
-<img width="2764" height="1454" alt="HMvIm3CW8AEaSz0" src="https://github.com/user-attachments/assets/356f22d6-7331-49c2-b1b5-b41fe151206a" />
+<img width="1382" height="727" alt="2d3d" src="https://github.com/user-attachments/assets/a1c0a39f-3a77-4aa7-bbc6-ac55de6d8935" />
 
 ### 1. Gather Input Strips
 You need to import your original 2D assets back into the VSE as reference strips. You can easily find the file paths for these original 2D images via the Material properties of your 3D assets. Import them as image strips alongside your depth map and your 360 background strip.
