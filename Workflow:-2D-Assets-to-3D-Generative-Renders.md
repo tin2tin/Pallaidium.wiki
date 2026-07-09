@@ -1,6 +1,6 @@
 # Workflow: 2D Assets to 3D Generative Renders
 
-This guide outlines a hybrid pipeline combining standard 3D scene composition in Blender with generative AI utilizing **Pallaidium** and **FLUX.2 Klein**. You will learn how to convert 2D assets into 3D geometry using Pixal3d, build a 360° lit environment, compose shots in the Video Sequence Editor (VSE), extract depth maps, and use multi-image reference prompting to achieve character-, location-, and light-consistent results.
+This guide outlines a hybrid pipeline combining standard 3D scene composition in Blender with generative AI utilizing **Pallaidium** and **FLUX.2 Klein**. You will learn how to convert 2D assets into 3D, build a 360° lit environment, compose shots in the Video Sequence Editor (VSE), extract depth maps, and use multi-image reference prompting to achieve character-, location-, and light-consistent results.
 
 [YouTube](https://www.youtube.com/watch?v=8m2GPwNiVNs)
 
@@ -20,8 +20,7 @@ This guide outlines a hybrid pipeline combining standard 3D scene composition in
 Before you begin, ensure you have Blender installed along with the following add-ons, tools, and models:
 
 **Blender Add-ons & Tools:**
-*   **Pixal3d**: Highly recommended for the best quality 2D-to-3D mesh generation.
-*   **Asset_Generator-2D-3D**: Alternative for converting flat images to 3D meshes. [GitHub Link](https://github.com/tin2tin/Asset_Generator-2D-3D)
+*   **Asset_Generator-2D-3D**: For converting flat images to 3D meshes. [GitHub Link](https://github.com/tin2tin/Asset_Generator-2D-3D)
 *   **AutoRetopo**: For optimizing the generated 3D meshes. [GitHub Link](https://github.com/tin2tin/AutoRetopo)
 *   **HDRI Strip to 3D Environment**: To convert image strips to halfdomes or HDRI environments. [GitHub Link](https://github.com/tin2tin/hdri_strip_to_3d_enviroment)
 *   **HDRI Sun Aligner**: For automatic light alignment. [GitHub Link](https://github.com/akej74/hdri-sun-aligner)
@@ -56,9 +55,9 @@ https://github.com/user-attachments/assets/44a4e4b9-a375-46c2-9e17-a7c3473c605c
    * Generate an equirectangular panoramic image of your desired environment (e.g., *a playground in suburbia on a sunny day*). 
    * **Upscale:** Use Pallaidium's built-in Nvidia upscaler (set to `Upscale 4x`) to increase the resolution of your environment texture for high-quality backgrounds and reflections.
 2. **Setup the Environment:** 
-   * Import the upscaled 360 image as an image strip in the VSE.
-   * With the strip selected, use the **HDRI Strip to 3D Environment** add-on. 
-   * *Note:* You can convert this strip into either an **HDRI Environment** or a **Half Dome**. **You must set it up as an HDRI environment first** so the light data is broadcast into the scene.
+   * Select the upscaled 360 image strip in the VSE.
+   * With the strip selected, use Strip > the **HDRI Strip to 3D Environment** add-on. 
+   * *Note:* You can convert this strip into either an **HDRI Environment** or a **Half Dome**. **You must set it up as an HDRI environment** so that the light data is broadcast into the scene.
 3. **Align the Lighting:** 
    * With the HDRI environment active, use the **HDRI Sun Aligner** add-on. This tool requires the HDRI data to detect the light angle (the brightest point in the sky) and will automatically align Blender's Sun light to match. This instantly creates realistic, cohesive shadows for your 3D assets.
    * *Optional:* Once the sun is aligned, you can switch the background to a Half Dome if you prefer having standard physical geometry for the background in your viewport.
