@@ -85,7 +85,7 @@ Now we compose the actual shot and extract the depth data the AI needs to unders
 
 This is where everything comes together. We will feed our original 2D assets, our new depth map, and our background into Pallaidium using FLUX.2.
 
-<img width="1382" height="727" alt="2d3d" src="https://github.com/user-attachments/assets/a1c0a39f-3a77-4aa7-bbc6-ac55de6d8935" />
+<img width="1000" height="526" alt="2d3d" src="https://github.com/user-attachments/assets/a1c0a39f-3a77-4aa7-bbc6-ac55de6d8935" />
 
 ### 1. Gather Input Strips
 You need to import your original 2D assets back into the VSE as reference strips. You can easily find the file paths for these original 2D images via the Material properties of your 3D assets. Import them as image strips alongside your depth map and your 360 background strip.
